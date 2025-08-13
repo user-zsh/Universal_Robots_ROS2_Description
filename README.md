@@ -1,6 +1,6 @@
 # Universal_Robots_ROS2_Description
 
-This repository contains description files and meshes for *Universal Robots* manipulators.
+此代码仓库包含用于 Universal Robots 机械臂的描述文件和网格模型
 
 ## Build status
 
@@ -26,7 +26,7 @@ All other content is licensed under the BSD-3-Clause license
 
 ## Testing description of a manipulator
 
-To visualize the robot install this repository to you workspace and execute the following:
+要可视化该机器人，请将此仓库安装到你的工作空间中，然后执行以下命令
 
 ``` bash
 ros2 launch ur_description view_ur.launch.py ur_type:=ur5e
